@@ -1,0 +1,1 @@
+[6](https://www.pravoslavna-srbija.com/sveto-pismo-biblija/01_1MO/011MO002)
